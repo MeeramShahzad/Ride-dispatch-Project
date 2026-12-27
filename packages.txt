@@ -1,0 +1,3 @@
+g++
+openmpi-bin
+libopenmpi-dev
